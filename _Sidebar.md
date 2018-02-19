@@ -7,6 +7,7 @@
 
 #### Types
 * [Line](Line)
+* [Pixel](Pixel)
 
 #### Structures
 
