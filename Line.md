@@ -13,8 +13,8 @@ new Line(start, end);
 #### Parameters
 Parameter | Type | Description 
 --- | --- | ---
-start | Point | The start point of the line.
-end | Point | The end point of the line.
+start | [Point](Point) | The start point of the line.
+end | [Point](Point) | The end point of the line.
 
 ## Properties
 
@@ -38,7 +38,7 @@ line.distanceFrom(point);
 #### Parameters
 Parameter | Type | Description 
 --- | --- | ---
-point | Point | The point to find the distance from.
+point | [Point](Point) | The point to find the distance from.
 
 #### Returns
 The distance between the point and the closest point on the line.
