@@ -1,8 +1,6 @@
 ### Canvas-2D
 
-[Getting Started](Getting-Started)
-
-#### Canvas
+* [Getting Started](Getting-Started)
 * [Canvas2D](Canvas2D)
 
 #### Types
