@@ -6,7 +6,7 @@
 * [Canvas2D](Canvas2D)
 
 #### Types
-* 
+* [Line](Line)
 
 #### Structures
 
