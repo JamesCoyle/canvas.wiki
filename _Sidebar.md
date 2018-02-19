@@ -1,4 +1,4 @@
-# Canvas-2D
+## Canvas-2D
 
 [Getting Started](Getting-Started)
 
