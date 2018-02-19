@@ -379,3 +379,99 @@ value | float | The value for alpha. Values are between 0 and 1.
 
 #### Returns
 The current instance.
+
+### Red Shift [chainable]
+Adjust the red value by the given amount.
+
+#### Syntax
+```js
+color.redShift(amount);
+```
+
+#### Parameters
+Parameter | Type | Description 
+--- | --- | ---
+amount | float | The amount to adjust the red value by. Values are between -255 and 255.
+
+#### Returns
+The current instance.
+
+### Set Red [chainable]
+Explicitly set the red value.
+
+#### Syntax
+```js
+color.setRed(value);
+```
+
+#### Parameters
+Parameter | Type | Description 
+--- | --- | ---
+value | float | The value for red. Values are between 0 and 255.
+
+#### Returns
+The current instance.
+
+### Green Shift [chainable]
+Adjust the green value by the given amount.
+
+#### Syntax
+```js
+color.greenShift(amount);
+```
+
+#### Parameters
+Parameter | Type | Description 
+--- | --- | ---
+amount | float | The amount to adjust the green value by. Values are between -255 and 255.
+
+#### Returns
+The current instance.
+
+### Set Green [chainable]
+Explicitly set the green value.
+
+#### Syntax
+```js
+color.setGreen(value);
+```
+
+#### Parameters
+Parameter | Type | Description 
+--- | --- | ---
+value | float | The value for green. Values are between 0 and 255.
+
+#### Returns
+The current instance.
+
+### Blue Shift [chainable]
+Adjust the blue value by the given amount.
+
+#### Syntax
+```js
+color.blueShift(amount);
+```
+
+#### Parameters
+Parameter | Type | Description 
+--- | --- | ---
+amount | float | The amount to adjust the blue value by. Values are between -255 and 255.
+
+#### Returns
+The current instance.
+
+### Set Blue [chainable]
+Explicitly set the blue value.
+
+#### Syntax
+```js
+color.setBlue(value);
+```
+
+#### Parameters
+Parameter | Type | Description 
+--- | --- | ---
+value | float | The value for blue. Values are between 0 and 255.
+
+#### Returns
+The current instance.
