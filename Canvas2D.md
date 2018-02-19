@@ -1,4 +1,3 @@
-# Canvas2D
 ```js
 import Canvas2D from 'canvas/canvas-2d';
 ```
