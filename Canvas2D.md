@@ -63,7 +63,7 @@ console.log(canvas.center);
 ## Methods
 
 ### Update
-Callback within which drawables should be updated.
+Chainable. Callback within which drawables should be updated.
 
 #### Syntax
 ```js
@@ -78,7 +78,7 @@ ctx | CanvasRenderingContext2D | The context onto which drawables are drawn.
 delta | integer | The time since update was last called.
 
 ### Draw
-Callback within which drawables should be drawn.
+Chainable. Callback within which drawables should be drawn.
 
 #### Syntax
 ```js
@@ -93,7 +93,7 @@ Parameter | Type | Description
 ctx | CanvasRenderingContext2D | The context onto which drawables are drawn.
 
 ### Start
-Starts the loop which calls update and draw every frame.
+Chainable. Starts the loop which calls update and draw every frame.
 
 #### Syntax
 ```js
@@ -101,7 +101,7 @@ canvas.start();
 ```
 
 ### Pause
-Pauses the main loop. Calling start while paused will progress the animation forward by a frame.
+Chainable. Pauses the main loop. Calling start while paused will progress the animation forward by a frame.
 
 #### Syntax
 ```js
@@ -109,7 +109,7 @@ canvas.pause();
 ```
 
 ### Resume
-Resumes the main loop.
+Chainable. Resumes the main loop.
 
 #### Syntax
 ```js
