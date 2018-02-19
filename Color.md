@@ -105,10 +105,61 @@ Gets a hexadecimal representation of the color.
 console.log(color.hex);
 ```
 
+### Hue
+Gets the current hue angle.
 
+#### Syntax
+```js
+console.log(color.hue);
+```
 
+### Saturation
+Gets the current saturation.
 
+#### Syntax
+```js
+console.log(color.saturation);
+```
 
+### Lightness
+Gets the current lightness.
+
+#### Syntax
+```js
+console.log(color.lightness);
+```
+
+### Alpha
+Gets the current alpha value.
+
+#### Syntax
+```js
+console.log(color.alpha);
+```
+
+### Red
+Gets the current red value.
+
+#### Syntax
+```js
+console.log(color.red);
+```
+
+### Green
+Gets the current green value.
+
+#### Syntax
+```js
+console.log(color.green);
+```
+
+### Blue
+Gets the current blue value.
+
+#### Syntax
+```js
+console.log(color.blue);
+```
 
 ***
 
