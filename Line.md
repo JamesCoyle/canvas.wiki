@@ -57,4 +57,4 @@ Parameter | Type | Description
 percentage | float | A percentage value.
 
 #### Returns
-A `[Point](Point)` representing the point on the line that falls at the given percentage from the start point.
+A [`Point`](Point) representing the point on the line that falls at the given percentage from the start point.
