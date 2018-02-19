@@ -161,53 +161,221 @@ Gets the current blue value.
 console.log(color.blue);
 ```
 
-***
-
-***
-
-***
-
-***
-
-
-
-
 ## Methods
 
-### Distance From
-Returns the minimum distance of a point from the line.
+### Rotate [chainable]
+Rotates the current hue angle by the given value.
 
 #### Syntax
 ```js
-line.distanceFrom(point);
-```
-#### Parameters
-Parameter | Type | Description 
---- | --- | ---
-point | [Point](Point) | The point to find the distance from.
-
-#### Returns
-The distance between the point and the closest point on the line.
-
-### Get Point At
-Gets a point which is the given percentage along the line.
-
-#### Syntax
-```js
-line.getPointAt(percentage);
+color.rotate(degrees);
 ```
 
 #### Parameters
 Parameter | Type | Description 
 --- | --- | ---
-percentage | float | A percentage value.
+degrees | float | The amount to rotate the hue by.
 
 #### Returns
-A [`Point`](Point) representing the point on the line that falls at the given percentage from the start point.
-***
+The current instance.
 
-***
+### Complimentary [chainable]
+Sets the hue value to the color directly opposite in the color wheel.
 
-***
+#### Syntax
+```js
+color.complimentary();
+```
 
-***
+#### Returns
+The current instance.
+
+### Set Hue [chainable]
+Explicitly sets the value of hue.
+
+#### Syntax
+```js
+color.setHue(hue);
+```
+
+#### Parameters
+Parameter | Type | Description 
+--- | --- | ---
+hue| float | The value to assign to the hue.
+
+#### Returns
+The current instance.
+
+### Saturate [chainable]
+Increases the saturation by the given amount.
+
+#### Syntax
+```js
+color.saturate(amount);
+```
+
+#### Parameters
+Parameter | Type | Description 
+--- | --- | ---
+amount | float | The amount to increase saturation by. Values are between 0 and 1.
+
+#### Returns
+The current instance.
+
+
+### Desaturate [chainable]
+Decreases the saturation by the given amount.
+
+#### Syntax
+```js
+color.desaturate(amount);
+```
+
+#### Parameters
+Parameter | Type | Description 
+--- | --- | ---
+amount | float | The amount to decrease saturation by. Values are between 0 and 1.
+
+#### Returns
+The current instance.
+
+### Grayscale [chainable]
+Removes saturation completely leaving a grayscale shade.
+
+#### Syntax
+```js
+color.grayscale();
+```
+
+#### Returns
+The current instance.
+
+
+### setSaturation [chainable]
+Explicitly sets the saturation value.
+
+#### Syntax
+```js
+color.setSaturation(value);
+```
+
+#### Parameters
+Parameter | Type | Description 
+--- | --- | ---
+value | float | The value for saturation. Values are between 0 and 1.
+
+#### Returns
+The current instance.
+
+
+### Lighten [chainable]
+Increases the lightness by the given amount.
+
+#### Syntax
+```js
+color.lighten(amount);
+```
+
+#### Parameters
+Parameter | Type | Description 
+--- | --- | ---
+amount | float | The amount to increase lightness by. Values are between 0 and 1.
+
+#### Returns
+The current instance.
+
+
+### Darken [chainable]
+Decreases the lightness by the given amount.
+
+#### Syntax
+```js
+color.darken(amount);
+```
+
+#### Parameters
+Parameter | Type | Description 
+--- | --- | ---
+amount | float | The amount to decrease lightness by. Values are between 0 and 1.
+
+#### Returns
+The current instance.
+
+
+### Invert [chainable]
+Inverts the lightness value. Light becomes dark, dark becomes light. 
+
+#### Syntax
+```js
+color.invert();
+```
+
+#### Returns
+The current instance.
+
+
+### Set Lightness [chainable]
+Explicitly sets the lightness value.
+
+#### Syntax
+```js
+color.setLightness(value);
+```
+
+#### Parameters
+Parameter | Type | Description 
+--- | --- | ---
+value | float | The value for lightness. Values are between 0 and 1.
+
+#### Returns
+The current instance.
+
+
+### Opacify [chainable]
+Increases the alpha value by the given amount.
+
+#### Syntax
+```js
+color.opacify(amount);
+```
+
+#### Parameters
+Parameter | Type | Description 
+--- | --- | ---
+amount | float | The amount to increase the alpha by. Values are between 0 and 1.
+
+#### Returns
+The current instance.
+
+### Transparentize [chainable]
+Decreases the alpha value by the given amount.
+
+#### Syntax
+```js
+color.transparentize(amount);
+```
+
+#### Parameters
+Parameter | Type | Description 
+--- | --- | ---
+amount | float | The amount to decrease the alpha by. Values are between 0 and 1.
+
+#### Returns
+The current instance.
+
+
+### Set Alpha [chainable]
+Explicitly sets the alpha value.
+
+#### Syntax
+```js
+color.setAlpha(value);
+```
+
+#### Parameters
+Parameter | Type | Description 
+--- | --- | ---
+value | float | The value for alpha. Values are between 0 and 1.
+
+#### Returns
+The current instance.
