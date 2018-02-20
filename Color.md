@@ -1,7 +1,7 @@
 ```js
 import Color from 'canvas/types/color';
 ```
-The Color class provides an easy way to define and adjust color values in javascript. Values can then be converted to a number of CSS style color strings allowing for conversions between color formats.
+The Color class provides an easy way to define and adjust color values in javascript. Values can then be converted to a number of CSS-style color strings allowing for conversions between color formats.
 
 ## Instantiation
 ### Constructor
