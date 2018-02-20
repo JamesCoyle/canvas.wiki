@@ -41,7 +41,7 @@ drawable.fill(color);
 #### Parameters
 Parameter | Type | Description 
 --- | --- | ---
-color | [Color](Color) or [CSS Color](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value) | A color instance defining which color to use for the background fill.
+color | [Color](Color) or [CSSColorString](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value) | A color instance defining which color to use for the background fill.
 
 #### Returns
 The current instance.
