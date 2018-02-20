@@ -1,7 +1,7 @@
 ```js
 import Vector from 'canvas/types/vector';
 ```
-## Instanciation
+## Instantiation
 ### Constructor
 Creates a new `Vector` instance.
 
