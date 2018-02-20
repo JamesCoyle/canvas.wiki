@@ -6,7 +6,9 @@
 #### Types
 * [Color](Color)
 * [Drawable](Drawable)
-  *  [PathDrawable](PathDrawable)
+  * [PathDrawable](PathDrawable)
+  * [TextDrawable](TextDrawable)
+  * [ImageDrawable](ImageDrawable)
 * [Line](Line)
 * [Pixel](Pixel)
 * [Point](Point)
