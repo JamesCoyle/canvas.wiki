@@ -41,9 +41,7 @@ drawable.fill(color);
 #### Parameters
 Parameter | Type | Description 
 --- | --- | ---
-color | [Color](Color) or string | A color instance defining which color to use for the background fill.
-
-Note: If given a string, a new instance of color will be created locally. It is recommended that color values are cached and reused wherever possible and adjustments made via the provided methods in order to avoid the instantiation overheads during expensive update cycles.
+color | [Color](Color) or [CSS Color](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value) | A color instance defining which color to use for the background fill.
 
 #### Returns
 The current instance.
