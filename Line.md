@@ -1,5 +1,5 @@
 ```js
-import Canvas2D from 'canvas/types/line';
+import Line from 'canvas/types/line';
 ```
 ## Instanciation
 ### Constructor
