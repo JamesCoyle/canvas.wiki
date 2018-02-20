@@ -1,5 +1,5 @@
 ```js
-import Canvas2D from 'canvas/types/color';
+import Color from 'canvas/types/color';
 ```
 ## Instanciation
 ### Constructor
