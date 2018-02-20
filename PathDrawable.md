@@ -1,4 +1,4 @@
-Extends (Drawable)[Drawable] by providing functionality specific to path based objects.
+Extends [Drawable](Drawable) by providing functionality specific to path based objects.
 
 ## Additional Methods
 
