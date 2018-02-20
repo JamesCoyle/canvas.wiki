@@ -2,7 +2,7 @@
 import { Drawable } from 'canvas/types/drawable';
 ```
 ## Notes
-This class is the base for all drawable components. You shouldn't directly create an instance but are free to extend this class to provide your own custom drawables.
+This class is the base for all drawable components. You shouldn't directly create an instance but are free to extend this class to provide your own custom drawables. Generally you will only ever need to extend `Drawable`'s child classes.
 
 ## Properties
 
