@@ -64,6 +64,23 @@ y | float | The distance to move in the y-axis.
 #### Returns
 The current instance.
 
+### Translate Angle [chainable]
+Adds a translation to the transform queue where the object is translated along the line defined by the given angle.
+
+#### Syntax
+```js
+transform.translateAngle(angle, distance);
+```
+
+#### Parameters
+Parameter | Type | Description 
+--- | --- | ---
+angle | float | The angle along which to rotate.
+y | float | The distance to move along the line defined by angle.
+
+#### Returns
+The current instance.
+
 ### Scale [chainable]
 Adds a scale to the transform queue.
 
