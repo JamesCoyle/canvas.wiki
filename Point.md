@@ -1,7 +1,7 @@
 ```js
 import Point from 'canvas/types/point';
 ```
-## Instanciation
+## Instantiation
 ### Constructor
 Creates a new `Point` instance.
 
