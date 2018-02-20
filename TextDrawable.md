@@ -1,5 +1,9 @@
 Extends [Drawable](Drawable) by providing functionality specific to text based objects.
 
+```js
+import { TextDrawable } from 'canvas/types/drawable';
+```
+
 ## Additional Methods
 
 ### Font [chainable]
