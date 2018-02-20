@@ -1,7 +1,7 @@
 ```js
 import Line from 'canvas/types/line';
 ```
-## Instanciation
+## Instantiation
 ### Constructor
 Creates a new `Line` instance.
 
