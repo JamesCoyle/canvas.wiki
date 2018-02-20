@@ -1,5 +1,9 @@
 Extends [Drawable](Drawable) by providing functionality specific to image based objects.
 
+```js
+import { ImageDrawable } from 'canvas/types/drawable';
+```
+
 ## Additional Methods
 
 ### Draw [chainable]
