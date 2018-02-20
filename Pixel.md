@@ -1,5 +1,5 @@
 ```js
-import Canvas2D from 'canvas/types/pixel';
+import Pixel from 'canvas/types/pixel';
 ```
 ## Instanciation
 ### Constructor
