@@ -1,3 +1,15 @@
+```js
+import Transform from 'canvas/types/transform';
+```
+## Instantiation
+### Constructor
+Creates a new `Transform` instance.
+
+#### Syntax
+```js
+new Transform();
+```
+
 ## Methods
 ### Add [chainable]
 Adds the given translation queue to the current transform queue.
