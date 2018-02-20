@@ -1,7 +1,7 @@
 ```js
 import Color from 'canvas/types/color';
 ```
-## Instanciation
+## Instantiation
 ### Constructor
 Creates a new `Color` instance.
 
