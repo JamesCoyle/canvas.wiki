@@ -1,7 +1,7 @@
 Extends [Drawable](Drawable) by providing functionality specific to path based objects.
 
 ```js
-import { Drawable } from 'canvas/types/drawable';
+import { PathDrawable } from 'canvas/types/drawable';
 ```
 
 ## Additional Methods
