@@ -1,4 +1,15 @@
 ## Methods
+### Add [chainable]
+Adds the given translation queue to the current transform queue.
+
+#### Syntax
+```js
+transform.add(transform2);
+```
+
+#### Returns
+The current instance.
+
 ### Rotate [chainable]
 Adds a rotation to the transform queue.
 
@@ -126,6 +137,22 @@ transform.scaleY(value);
 Parameter | Type | Description 
 --- | --- | ---
 value | float | The scale factor to scale the y-axis by.
+
+#### Returns
+The current instance.
+
+### Apply To [chainable]
+Applies the transform queue to the given rendering context. This is called automatically for [Drawables](Drawable).
+
+#### Syntax
+```js
+transform.applyTo(ctx);
+```
+
+#### Parameters
+Parameter | Type | Description 
+--- | --- | ---
+ctx | float | The rendering context to apply the transforms to.
 
 #### Returns
 The current instance.
