@@ -1,7 +1,7 @@
 ```js
 import Pixel from 'canvas/types/pixel';
 ```
-## Instanciation
+## Instantiation
 ### Constructor
 Creates a new `Pixel` instance.
 
