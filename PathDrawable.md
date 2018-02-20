@@ -1,8 +1,8 @@
-Extends [Drawable](Drawable) by providing functionality specific to path based objects.
-
 ```js
 import { PathDrawable } from 'canvas/types/drawable';
 ```
+
+Extends [Drawable](Drawable) by providing functionality specific to path based objects.
 
 ## Additional Methods
 
